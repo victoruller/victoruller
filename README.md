@@ -13,4 +13,12 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+<div align="center">
+
+[![My GitCity Skyline](https://gitcity.natrajx.in/api/svg?u=victoruller&width=800)](https://gitcity.natrajx.in/victoruller)
+
+*Every building is a contribution. Every street is a week. [Explore your own city →](https://gitcity.natrajx.in)*
+
+</div>
 -->
